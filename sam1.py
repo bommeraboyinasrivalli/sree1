@@ -7,3 +7,4 @@ c=sum*6
 d=c/4
 print(f "answer:{d}")
 print("srivalli")
+print("ganga")
